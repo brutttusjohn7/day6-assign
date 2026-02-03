@@ -1,0 +1,30 @@
+1.package Assigmnt;
+class Bird {
+	    void fly() {
+	        System.out.println("Bird is flying");
+	    }
+	}
+	class Sparrow extends Bird {
+	    public static void main(String[] args) {
+	        Sparrow sparrow = new Sparrow();
+	        sparrow.fly(); // Accessing the fly method
+	    }
+	}
+
+
+2.package Assigmnt;
+  public class Assignmnt5 {
+	public static void main(String[] args) {
+		int[][] array = {
+	            {1, 2, 3, 4},
+	            {5, 6, 7, 8},
+	            {9, 10, 11, 12}
+	        };
+	        for (int[] row : array) {
+	            for (int value : row) {
+	                System.out.print(value + " ");
+	            }
+	            System.out.println();
+	        }
+	    }
+		}
